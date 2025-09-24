@@ -1,0 +1,69 @@
+button:
+  about: About
+  back: Back
+  go: GO
+  home: Home
+  toggle_dark: Toggle dark mode
+  toggle_langs: Change languages
+intro:
+  desc: Opinionated Vite Starter Template
+  dynamic-route: Demo of dynamic route
+  hi: Hi, {name}!
+  aka: Also known as
+  whats-your-name: What's your name?
+not-found: Not found
+header:
+  home: Home
+  shop: Shop
+  pages: Pages
+  blog: Blog
+  contact: Contact
+  setting: Setting
+  vnd: VND
+  rub: RUB
+  pound: Pound
+  usd: USD
+  euro: Euro
+  jp: JP
+  rup: Rupee
+  rmb: RMB
+  my ccount: My Account
+  checkout: Checkout
+  download: Download
+  sign out: Sign out
+  menu product items: Menu product items
+  placeholder search: Enter your search key...
+footer:
+  commit: We are always committed to serving you with the best services. Connect to receive more offers immediately.
+  help: NEED HELP?
+  copyright: Copyright
+  all rights reserved: All Rights Reserved
+  information: INFORMATION
+  delivery: Delivery
+  about us: About Us
+  secure payment: Secure Payment
+  contact us: Contact Us
+  sitemap: Sitemap
+  stores: Stores
+  link: LINKS
+  legal notice: Legal Notice
+  prices drop: Prices Drop
+  new products: New Products
+  best sales: Best Sales
+  login: Login
+  my account: My Account
+  newsletter: NEWSLETTER
+  subscribe: You may unsubscribe at any moment. For that purpose, please find our contact info in the legal notice.
+  sign up today: Be the First to Know. Sign up for newsletter today!
+  sign up: Sign up
+service:
+  shipping-title: Shipping support
+  shipping-desc: Always update status
+  return-title: Free returns
+  return-desc: Free within 9 days
+  contact-title: Support
+  contact-desc: Ready to contact anywhen
+  payment-secure-title: Payment Secure
+  payment-secure-desc: Easy and convenient.
+  chat-title: Live chat
+  chat-desc: Share exchange with seller
